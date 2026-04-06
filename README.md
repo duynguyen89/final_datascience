@@ -66,7 +66,7 @@ streamlit run frontend/app.py
 ```
 
 ### 3. Khởi chạy trên Streamlit Cloud
-Link truy cập: 
+Link truy cập: https://group3-project1-final.streamlit.app/
 
 ### 4. Tải file mẫu trải nghiệm
 Sau khi website khởi chạy, bạn duyệt qua mục **Trang chủ** và tải xuống **File Mẫu (CSV)** tương ứng để thực hiện kéo-thả thử tính năng *Dự báo & Quét bất thường hàng loạt*.
